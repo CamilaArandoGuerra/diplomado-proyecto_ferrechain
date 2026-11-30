@@ -1,0 +1,196 @@
+{
+  "dificultad": 4,
+  "autorizados": {
+    "ALM-01": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+    "CAJ-01": "0323f541d5cbcc9b1a49857b04a15efe1133bdcfebe05534cdd43034394812b76b",
+    "CAJ-02": "03cdd7f0eff575dbc3f1bb5e30f4a89245640a2511c718eaae258738b9f4ac0794"
+  },
+  "bloques": [
+    {
+      "indice": 0,
+      "movimientos": [],
+      "hash_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+      "dificultad": 4,
+      "marca_tiempo": "2026-11-27T00:00:00+00:00",
+      "nonce": 130517,
+      "raiz_merkle": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash": "00003463362b9f8597aee222fdbacad4dcc56af0250e19557dd1cb7e1e0818e6"
+    },
+    {
+      "indice": 1,
+      "movimientos": [
+        {
+          "codigo_producto": "CEM-IP30",
+          "producto": "Cemento IP-30 bolsa 50 kg",
+          "tipo": "ENTRADA",
+          "cantidad": 200,
+          "unidad": "bolsa",
+          "responsable": "ALM-01",
+          "documento": "NR-1041",
+          "fecha": "2026-11-23T08:10:00-04:00",
+          "clave_publica": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+          "firma": "30450221008b9af991c4bcbfec18334fe5215ea4c9ae32ecc27ec4993ab9de9fb22ed31d2f02204541483f6cd9897e00cb70578dcc2ab53ca19a487459509f8ba25d4767e19892"
+        },
+        {
+          "codigo_producto": "FIE-12",
+          "producto": "Fierro corrugado 12 mm x 12 m",
+          "tipo": "ENTRADA",
+          "cantidad": 150,
+          "unidad": "barra",
+          "responsable": "ALM-01",
+          "documento": "NR-1042",
+          "fecha": "2026-11-23T08:40:00-04:00",
+          "clave_publica": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+          "firma": "3045022100a5bbcbb6211f99759e4d0cdce56e893930c13ca303f3709a0b0bcc0a791bd85f02207eb3f334f4a1334d6c0ca60d51c98ea5eab7e9dca2625e49c672ce4745cec1bc"
+        },
+        {
+          "codigo_producto": "CLA-3",
+          "producto": "Clavo de 3 pulgadas",
+          "tipo": "ENTRADA",
+          "cantidad": 80,
+          "unidad": "kg",
+          "responsable": "ALM-01",
+          "documento": "NR-1043",
+          "fecha": "2026-11-23T09:05:00-04:00",
+          "clave_publica": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+          "firma": "3045022100bee42d98403df737bc1bc2560f568cc96e9f4187f6f55efdcaf66c1430717d4f022076e12de17a4863546f5fc303677f432b2221e46126723269130681f0ca73bba8"
+        }
+      ],
+      "hash_anterior": "00003463362b9f8597aee222fdbacad4dcc56af0250e19557dd1cb7e1e0818e6",
+      "dificultad": 4,
+      "marca_tiempo": "2026-11-30T18:45:34+00:00",
+      "nonce": 27849,
+      "raiz_merkle": "78b1c4d3565c7f9e33f7b1abbb3c5e80fe33853d06dc0416345de51c0cc517a8",
+      "hash": "000018a9cabc6a75d753c4e210f3ea97e04d2c74ea9ac47ae8ffeb0d39bbc723"
+    },
+    {
+      "indice": 2,
+      "movimientos": [
+        {
+          "codigo_producto": "CEM-IP30",
+          "producto": "Cemento IP-30 bolsa 50 kg",
+          "tipo": "SALIDA",
+          "cantidad": 45,
+          "unidad": "bolsa",
+          "responsable": "CAJ-01",
+          "documento": "NV-5531",
+          "fecha": "2026-11-24T10:15:00-04:00",
+          "clave_publica": "0323f541d5cbcc9b1a49857b04a15efe1133bdcfebe05534cdd43034394812b76b",
+          "firma": "304402203f8aa9ec358bf0db9b7350e4262a166de026fa920466b6e663bccc2997eec289022004cc3925e7f8e3d1f1c3d1920b70dc6b1933b8258b01b5b57caade831838e43e"
+        },
+        {
+          "codigo_producto": "FIE-12",
+          "producto": "Fierro corrugado 12 mm x 12 m",
+          "tipo": "SALIDA",
+          "cantidad": 30,
+          "unidad": "barra",
+          "responsable": "CAJ-01",
+          "documento": "NV-5532",
+          "fecha": "2026-11-24T11:02:00-04:00",
+          "clave_publica": "0323f541d5cbcc9b1a49857b04a15efe1133bdcfebe05534cdd43034394812b76b",
+          "firma": "3045022100b7601148829e7b476daee02ebef1d58080807fcec0614a4945f2b1efbe03f6390220543f1a2848c7be74724512a8c2b5b3b5d5b574ae633eb5112060a12cc0ab7d97"
+        },
+        {
+          "codigo_producto": "CLA-3",
+          "producto": "Clavo de 3 pulgadas",
+          "tipo": "SALIDA",
+          "cantidad": 12,
+          "unidad": "kg",
+          "responsable": "CAJ-02",
+          "documento": "NV-5533",
+          "fecha": "2026-11-24T15:30:00-04:00",
+          "clave_publica": "03cdd7f0eff575dbc3f1bb5e30f4a89245640a2511c718eaae258738b9f4ac0794",
+          "firma": "3045022100c56808d9873eadf50d1de4fbe55d7e7b5dcb521ca6fbe8697406c56b0dcd420902206018853d9678aa5714cea2f8017cc3fa5287f543fd80dc347fcd5427239ce701"
+        }
+      ],
+      "hash_anterior": "000018a9cabc6a75d753c4e210f3ea97e04d2c74ea9ac47ae8ffeb0d39bbc723",
+      "dificultad": 4,
+      "marca_tiempo": "2026-11-30T18:45:35+00:00",
+      "nonce": 87502,
+      "raiz_merkle": "6dd17b6ab775521ba8473b6a14b1f015674813fb8c7e524f1e26e7dd3817ebfc",
+      "hash": "0000bb9cda419e45e6743db8f9e9bbe4c9688a8a2446bae87b6f2bd10230ef5f"
+    },
+    {
+      "indice": 3,
+      "movimientos": [
+        {
+          "codigo_producto": "TUB-PVC4",
+          "producto": "Tubo PVC 4 pulgadas x 6 m",
+          "tipo": "ENTRADA",
+          "cantidad": 60,
+          "unidad": "pieza",
+          "responsable": "ALM-01",
+          "documento": "NR-1050",
+          "fecha": "2026-11-25T08:20:00-04:00",
+          "clave_publica": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+          "firma": "3045022100fd6d3333dfc24e5facc0ffd0a5c35237ebd3e70594b45581dbf3495d5c8e28690220106450264d973e011ac8bc415b5ae90036346a77cb45864eab4052b8faf72230"
+        },
+        {
+          "codigo_producto": "CEM-IP30",
+          "producto": "Cemento IP-30 bolsa 50 kg",
+          "tipo": "SALIDA",
+          "cantidad": 70,
+          "unidad": "bolsa",
+          "responsable": "CAJ-02",
+          "documento": "NV-5540",
+          "fecha": "2026-11-25T09:45:00-04:00",
+          "clave_publica": "03cdd7f0eff575dbc3f1bb5e30f4a89245640a2511c718eaae258738b9f4ac0794",
+          "firma": "3044022062d88eb454058a82302465e4080f53b80ec09305316653d4cbc542730b55e58d02206425a5954cdd423b2b7a12230589e59f61b4443e65c975d5009db9d7d34e6655"
+        },
+        {
+          "codigo_producto": "TUB-PVC4",
+          "producto": "Tubo PVC 4 pulgadas x 6 m",
+          "tipo": "SALIDA",
+          "cantidad": 8,
+          "unidad": "pieza",
+          "responsable": "CAJ-01",
+          "documento": "NV-5541",
+          "fecha": "2026-11-25T16:10:00-04:00",
+          "clave_publica": "0323f541d5cbcc9b1a49857b04a15efe1133bdcfebe05534cdd43034394812b76b",
+          "firma": "304402205f20b77b089550f0063789564d1da03cb91afc266f5fc4a7a4a7ebf4334b34190220213b61477140403a04af94e9c33db33b5fba2893a1b694d81b4f0c37bb8da918"
+        }
+      ],
+      "hash_anterior": "0000bb9cda419e45e6743db8f9e9bbe4c9688a8a2446bae87b6f2bd10230ef5f",
+      "dificultad": 4,
+      "marca_tiempo": "2026-11-30T18:45:35+00:00",
+      "nonce": 217400,
+      "raiz_merkle": "a52c96fdbe872c1a412a41fbd147099174332c50a0b74c6133c57a992b78a3f9",
+      "hash": "00007c84428c4e71e9b277fd2f654c0dd81c257f59734653c6bc7860edf93f67"
+    },
+    {
+      "indice": 4,
+      "movimientos": [
+        {
+          "codigo_producto": "FIE-12",
+          "producto": "Fierro corrugado 12 mm x 12 m",
+          "tipo": "SALIDA",
+          "cantidad": 25,
+          "unidad": "barra",
+          "responsable": "CAJ-01",
+          "documento": "NV-5560",
+          "fecha": "2026-11-26T10:00:00-04:00",
+          "clave_publica": "0323f541d5cbcc9b1a49857b04a15efe1133bdcfebe05534cdd43034394812b76b",
+          "firma": "30460221009eb17c45b025eaf4350f9143f300b52dd8b6d1eb5ee0d81d86a90b182153df9f022100fc8021cc58ab7dcef24cbe903d6d425cec57d09651b2d8d525325dbecffb6f08"
+        },
+        {
+          "codigo_producto": "CEM-IP30",
+          "producto": "Cemento IP-30 bolsa 50 kg",
+          "tipo": "ENTRADA",
+          "cantidad": 100,
+          "unidad": "bolsa",
+          "responsable": "ALM-01",
+          "documento": "NR-1061",
+          "fecha": "2026-11-26T14:30:00-04:00",
+          "clave_publica": "0306e668623da37e3ccab8ee78934dd760c301d0d516cdb2796504d62ccba771aa",
+          "firma": "3045022100d80932360785ee94202a45815afafeee356e5516bfc00ce76ba7964cd38f911b02204fac83bb3cfe88e04adfd7f1dd571892505c624d48ecad03b333c68fe290fcb0"
+        }
+      ],
+      "hash_anterior": "00007c84428c4e71e9b277fd2f654c0dd81c257f59734653c6bc7860edf93f67",
+      "dificultad": 4,
+      "marca_tiempo": "2026-11-30T18:45:37+00:00",
+      "nonce": 36168,
+      "raiz_merkle": "77bcb7a7f3faadea963acd7d0ee41badb3f97aae089847d0587a14c7373525e4",
+      "hash": "0000ff126584a82e00ce141c5f87e34911ff3d81da0c411f533926a49a8c0bdc"
+    }
+  ]
+}
