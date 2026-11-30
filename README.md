@@ -4,7 +4,7 @@ Proyecto final del módulo *Cadena de bloques* · **Modalidad B (prototipo en Py
 Caso: **inventario de una ferretería en Sucre (Bolivia)** con tienda central, sucursal y auditor externo.
 Manipulación que se detecta: **ocultar una salida de mercadería** (además de alterar cantidades y borrar bloques).
 
-**Integrantes:** Huasco Fernández Josué Gamaliel · _[integrante 2]_ · _[integrante 3]_
+**Integrantes:** Camila Arando Guerra · Espinoza Cava Chelsea Melany  · Verduguez Choquevillca Shariel Aylin
 
 ## ¿Qué hace?
 
